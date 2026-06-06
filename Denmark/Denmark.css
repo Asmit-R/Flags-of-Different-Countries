@@ -1,0 +1,50 @@
+body{
+    background-color: black;
+    height: 100vh;
+}
+
+.container{
+    background-color: white;
+    height: 500px;
+    width: 700px;
+    position:relative;
+    left: 260px;
+    top: 95px;
+}
+
+.first,.second{
+    position:absolute;
+height: 200px;
+width: 200px;
+background-color: rgb(200,16,46)
+}
+
+.first{
+    top:0px;
+    left:0px;
+}
+
+.second{
+    bottom:0px;
+    left:0px
+}
+
+
+.third,.fourth{
+    height: 200px;
+    width: 400px;
+    position:absolute;
+    background-color: rgb(200,16,46)
+}
+
+.third{
+    right: 0px;
+    bottom: 0px;
+}
+
+.fourth{
+    right: 0px;
+    top: 0px;
+}
+
+

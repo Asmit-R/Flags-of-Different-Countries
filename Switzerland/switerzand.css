@@ -1,0 +1,31 @@
+body{
+    background-color: black;
+    height: 100vh;
+}
+
+.container{
+    height: 500px;
+    width: 700px;
+    background-color: rgb(218, 41, 28);
+    position: relative;
+    top: 95px;
+    left: 260px;
+}
+
+.one{
+    height: 300px;
+    width: 100px;
+    background-color: white;
+    position: absolute;
+    left: 300px;
+    top: 100px;
+}
+
+.two{
+    height: 100px;
+    width: 300px;
+    background-color: white;
+    position: absolute;
+    left: 200px;
+    top: 200px;
+}

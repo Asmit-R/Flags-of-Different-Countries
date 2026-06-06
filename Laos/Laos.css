@@ -1,0 +1,33 @@
+body{
+    background-color: black;
+    height: 100vh;
+}
+
+.container{
+    height: 500px;
+    width: 700px;
+    position:relative;
+    background-color: rgb(194, 17, 17);
+    top: 90px;
+    left: 260px;
+
+}
+
+.square{
+    height: 250px;
+    width: 700px;
+    position:relative;
+    background-color: rgb(17, 17, 145);
+    top: 125px;
+
+}
+
+.circle{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(233, 232, 232);
+    border-radius: 50%;
+    position:absolute;
+    top: 25px;
+    left: 250px;
+}
